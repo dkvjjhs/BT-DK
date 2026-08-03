@@ -1,0 +1,6 @@
+{
+  "name": "BT DK",
+  "description": "Braille PDF to Accessible PDF Converter - Convert Braille documents to layout-preserved accessible PDFs and text-only PDFs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
